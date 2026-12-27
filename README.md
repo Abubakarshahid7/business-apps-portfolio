@@ -1,12 +1,14 @@
 # Business apps by Abubakar Shahid
 
+**[Open the live portfolio](https://abubakarshahid7.github.io/business-apps-portfolio/)** · [Discuss a project](https://github.com/Abubakarshahid7/business-apps-portfolio/issues/new)
+
 Three interactive prototypes for businesses looking for custom web development.
 
 | Demo | Try this | What it shows |
 | --- | --- | --- |
-| Leadline | Move Atlas Interiors to Won | A sales team can track open quotes and won revenue separately. |
-| Dawn Coffee | Add House blend and Highland | Customers can see delivery fees drop to zero as their cart crosses Rs 4,000. |
-| Studio Hours | Reserve a portrait session, then cancel it | The time disappears from available slots and returns on cancellation. |
+| [Leadline](https://abubakarshahid7.github.io/business-apps-portfolio/#pipeline) | Move Atlas Interiors to Won | A sales team can track open quotes and won revenue separately. |
+| [Dawn Coffee](https://abubakarshahid7.github.io/business-apps-portfolio/#shop) | Add House blend and Highland | Customers can see delivery fees drop to zero as their cart crosses Rs 4,000. |
+| [Studio Hours](https://abubakarshahid7.github.io/business-apps-portfolio/#booking) | Reserve a portrait session, then cancel it | The time disappears from available slots and returns on cancellation. |
 
 ## Run locally
 
