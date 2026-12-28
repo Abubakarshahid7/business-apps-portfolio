@@ -73,27 +73,110 @@ small{color:#bccdca;font-size:14px}
 @media(max-width:800px){#menu{display:flex;padding:6px 9px}.bar{height:70px;gap:10px}.bar .cta{margin-left:auto}.bar nav{display:none;position:absolute;inset:70px 0 auto;background:#101b1c;padding:24px 6%;border-bottom:1px solid var(--edge)}nav.open{display:grid}.hero .wrap{flex-direction:column;min-height:0}.copy{width:100%;padding:58px 0 0}#art{position:static;width:min(110%,475px);margin:-8px 0}.block{padding:56px 0}#about{grid-template-columns:1fr;gap:0}h1{font-size:clamp(43px,11.4vw,70px)}}
 @media(max-width:640px){.services,.work,form{grid-template-columns:1fr}.brand{font-size:16px;gap:6px}.brand svg{width:29px}.bar .cta{font-size:14px;padding:9px}.bar .cta svg{display:none}.actions{gap:10px;margin-top:26px}.actions .cta{padding:12px 15px;font-size:15px}.copy p{font-size:17px;max-width:100%}.tag{font-size:13px}.services,.work{margin-top:26px}.wrap{width:90%}.bar{gap:6px}}
 @media(max-width:365px){.bar .brand{font-size:14px}.brand svg{width:23px}.bar .cta{font-size:13px;padding:8px}h1{font-size:38px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}</style></head>
-<body id="top"><header><div class="wrap bar"><a class="brand" href="#top"><svg viewBox="0 0 44 38" fill="currentColor" aria-hidden="true"><path d="M0 35L18 3h9L9 35Zm14 0L29 9l5 9-10 17Zm15 0 7-12 7 12Z"/></svg>Abubakar Shahid</a><nav id="navigation"><a href="#services">Services</a><a href="#work">Projects</a><a href="#about">About us</a><a href="#quote">Contact</a></nav><a class="cta" href="https://wa.me/923141624463" target="_blank" rel="noopener noreferrer"><svg style="width:21px;height:21px;margin:0" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 17a10 10 0 1 1 4 4l-6 1Z"/><path fill="currentColor" d="M8 6q-3 1-1 5t7 6q3 1 4-3l-4-2-1.5 1.5q-2-1-3-3L11 9 9 6Z"/></svg>WhatsApp</a><button id="menu" aria-controls="navigation" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M2 5H22M2 12H22M2 19H22"/></svg></button></div></header>
-<main><section class="hero"><div class="wrap"><div class="copy"><div class="tag">Custom software studio</div><h1>Software for <span>your business.</span></h1><p>From online stores to internal tools, we design and build web apps that fit the way your team works.</p><div class="actions"><a class="cta primary" href="#quote">Get a quote</a><a class="cta" href="#work">Explore projects</a></div></div><canvas id="art" width="1000" height="1000" aria-hidden="true"></canvas></div></section>
-<section class="block" id="services"><div class="wrap"><div class="tag">Services</div><h2>What we build</h2><div class="services"><article><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 4H30V27H2Z M2 11H30M6 7.5H8M12 16L8 19L12 22M20 16L24 19L20 22"/></svg><h3>Web applications</h3><p>Give customers a place to book appointments, submit requests and track progress from any device.</p></article><article><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 10H28L30 29H2ZM10 13V8A6 6 0 0 1 22 8V13"/></svg><h3>E-commerce</h3><p>Make it easy to browse products, manage a cart and place orders while your team tracks stock.</p></article><article><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 3H14V14H3ZM18 3H29V14H18ZM3 18H14V29H3ZM18 18H29V29H18Z"/></svg><h3>Business systems</h3><p>Bring sales, invoicing and inventory into tools tailored to the people who manage them.</p></article></div></div></section>
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}body{background:#050819;--mint:#61ddff;--ink:#050819;--dim:#bbc5df}
+header{background:#06091bed}
+.bar .cta{border-color:#61ddff66}
+.brand svg{color:#76baff}
+.hero{background:radial-gradient(ellipse at 78% 45%,#133e864d,transparent 49%),radial-gradient(ellipse at 85% 73%,#572bae42,transparent 32%),#050819}
+.hero:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#629eff0d 1px,transparent 1px),linear-gradient(90deg,#629eff0d 1px,transparent 1px);background-size:60px 60px;mask-image:linear-gradient(90deg,transparent 16%,black 85%)}
+.hero .wrap{min-height:clamp(615px,51vw,760px);justify-content:space-between}
+.copy{width:55%;pointer-events:none}
+.copy a{pointer-events:auto}
+h1{font-size:clamp(48px,5.4vw,79px);line-height:1.075;letter-spacing:-.052em}
+h1 span{background:linear-gradient(95deg,#69eeff,#729cff 51%,#b393ff 94%);background-clip:text;color:transparent}
+.primary,form button{color:white;background:linear-gradient(112deg,#285ae9,#7040db);border-color:#a9c5ff52;box-shadow:0 8px 34px #254dff35}
+.primary:hover,form button:hover{background:#3659ec}
+#services{background:#090e22}
+.services article,.work article,details{background:linear-gradient(145deg,#121b39,#0b1024);border-color:#a4bcff30}
+.services article:hover,.work article:hover{border-color:#65b7ff}
+#quote{background:linear-gradient(125deg,#152958,#12112e);border-color:#859dff44}
+#quote input,select,textarea{background-color:#080e22}
+#quote .cta:hover{background:#273b69}
+.scene{position:absolute;right:-3%;width:54%;isolation:isolate;display:grid;justify-items:center}
+#stage{width:100%;aspect-ratio:1.1;position:relative;cursor:grab;touch-action:pan-y;user-select:none;perspective:850px}
+#stage:active{cursor:grabbing}
+#stage:before,#stage:after{position:absolute;content:'';pointer-events:none;z-index:-1}
+#stage:before{inset:8% 9% 7%;border:1px solid #659fff90;border-radius:50%;background:radial-gradient(ellipse,#174be877,#2652e628 68%,#478bff35);box-shadow:0 0 0 21px #559aff09,0 0 0 22px #83aeff24,0 0 80px #2946ed44,inset 0 0 60px #3856ff77}
+#stage:after{width:53%;height:8%;bottom:5%;left:23%;border:2px solid #68bdffff;border-radius:50%;background:radial-gradient(ellipse,#121859,#442cdf55);box-shadow:0 0 15px #4f84ff,inset 0 0 20px #7040ff,0 0 50px #5124ff}
+#robot,#altbot{position:absolute;inset:0;width:100%;height:100%;display:block}
+#altbot{filter:drop-shadow(0 0 25px #305de787);animation:bob 4s ease-in-out infinite}
+.rendered #altbot,.fallback #robot{display:none}
+.fallback #altbot{transform:rotateY(var(--turn,0deg))}
+#arm{transform-origin:345px 280px}
+.wave #arm{animation:wave 1.4s ease}
+.botcontrols{display:flex;gap:16px;align-items:center;color:#bdccf4;font-size:14px;z-index:2}
+.botcontrols button{font-size:14px;padding:7px 13px;border-radius:20px;background:#0f1836}
+.botcontrols button:hover{background:#213979}
+@keyframes bob{50%{translate:0 -10px}}
+@keyframes wave{35%,68%{transform:rotate(-110deg)}50%,80%{transform:rotate(-85deg)}}
+.still #altbot{animation:none}
+#process ol{padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:25px;list-style:none}
+#process li{padding-top:22px;border-top:2px solid #659dff}
+#process p{margin-top:10px}
+.stack{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+.stack span{background:#142048;padding:7px 15px;border-radius:22px;color:#bddbff;font-size:15px}
+details{border:1px solid var(--edge);padding:20px 24px;border-radius:13px;margin-bottom:14px}
+summary{cursor:pointer;font-size:19px;font-weight:600}
+details p{margin-top:12px;max-width:85ch}
+.services a{display:inline-block;margin-top:15px;color:var(--mint)}
+fieldset{display:grid;min-width:0;border:0;gap:16px;padding:0;margin:0}
+[hidden]{display:none!important}
+#review{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:1040px){.bar nav{gap:15px}.bar .brand{font-size:17px}.copy{width:52%}.botcontrols{gap:8px}}
+@media(max-width:900px){.bar nav{display:none;position:absolute;inset:70px 0 auto;background:#0d1431;padding:24px 6%;border-bottom:1px solid var(--edge)}.bar nav.open{display:grid}.bar .cta{margin-left:auto}#menu{display:flex;padding:6px}.bar{height:70px}}
+@media(max-width:800px){.hero .wrap{min-height:0}.hero{background:radial-gradient(ellipse at 50% 75%,#18275d,transparent 52%)}.scene{position:relative;right:auto;width:min(110%,500px);padding-bottom:34px}.copy{width:100%;padding:44px 0 0}.copy p{max-width:500px}h1{font-size:clamp(36px,9.3vw,62px);margin:18px 0}.actions{margin-top:22px}#process ol{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.bar .brand{font-size:15px}.botcontrols,.botcontrols button{font-size:13px}.botcontrols button{padding:7px 10px}#process ol{grid-template-columns:1fr}.hero .cta{font-size:14px;padding:11px 13px}.hero .actions{gap:8px}}
+@media(prefers-reduced-motion:reduce){#altbot{animation:none}}</style></head>
+<body id="top"><header><div class="wrap bar"><a class="brand" href="#top"><svg viewBox="0 0 44 38" fill="currentColor" aria-hidden="true"><path d="M0 35L18 3h9L9 35Zm14 0L29 9l5 9-10 17Zm15 0 7-12 7 12Z"/></svg>Abubakar Shahid</a><nav id="navigation"><a href="#services">Services</a><a href="#work">Projects</a><a href="#about">About us</a><a href="#process">Process</a><a href="#quote">Contact</a></nav><a class="cta" href="https://wa.me/923141624463" target="_blank" rel="noopener noreferrer"><svg style="width:21px;height:21px;margin:0" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 17a10 10 0 1 1 4 4l-6 1Z"/><path fill="currentColor" d="M8 6q-3 1-1 5t7 6q3 1 4-3l-4-2-1.5 1.5q-2-1-3-3L11 9 9 6Z"/></svg>WhatsApp</a><button id="menu" aria-controls="navigation" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M2 5H22M2 12H22M2 19H22"/></svg></button></div></header>
+<main><section class="hero"><div class="wrap"><div class="copy"><div class="tag">Custom software studio</div><h1>We build the future <span>of your business.</span></h1><p>We build online stores, custom web apps and automation tools that take repetitive work off your team’s hands.</p><div class="actions"><a class="cta primary" href="#quote">Start your project</a><a class="cta" href="#work">Explore projects</a></div></div><div class="scene"><div id="stage" aria-label="Interactive 3D robot. Drag to rotate or tap to wave.">
+<svg id="altbot" aria-hidden="true" viewBox="0 0 500 500">
+<defs><radialGradient id="metal" cx=".3" cy=".17" r=".89"><stop stop-color="white"/><stop offset=".45" stop-color="#d1eaff"/><stop offset=".83" stop-color="#7689d1"/><stop offset="1" stop-color="#6744ea"/></radialGradient><linearGradient id="visor" x2=".5" y2="1"><stop stop-color="#255599"/><stop offset=".4" stop-color="#070c26"/><stop offset="1" stop-color="#0d143c"/></linearGradient></defs>
+<g fill="url(#metal)" stroke="#102051" stroke-width="4">
+<rect x="191" y="375" width="58" height="66" rx="27"/><rect x="257" y="375" width="58" height="66" rx="27"/>
+<path d="M166 289Q162 227 249 227T337 288L308 377Q253 422 193 379Z"/>
+<rect x="106" y="262" width="54" height="120" rx="27" transform="rotate(24 133 322)"/>
+<g id="arm"><rect x="330" y="268" width="57" height="120" rx="28" transform="rotate(-28 358 328)"/></g>
+<circle cx="250" cy="321" r="28" fill="#0a1542"/><circle cx="250" cy="321" r="18" fill="none" stroke="#32e9ff" stroke-width="6"/>
+<g id="helmet" transform="rotate(-5 250 150)">
+<rect x="91" y="118" width="318" height="91" rx="42"/><rect x="109" y="53" width="282" height="218" rx="86"/>
+<rect x="120" y="82" width="242" height="164" rx="66" fill="url(#visor)" stroke="#405286" stroke-width="7"/>
+<g fill="#60f5ff" stroke="#10cfff" stroke-width="4"><rect x="174" y="132" width="24" height="57" rx="12"/><rect x="274" y="132" width="24" height="57" rx="12"/><path d="M216 197Q235 215 256 197" fill="none"/></g></g></g></svg>
+<canvas id="robot" aria-hidden="true"></canvas></div>
+<div class="botcontrols"><button id="hello" type="button">Say hello</button><span>Drag to rotate</span><button id="pause" type="button">Pause motion</button></div></div></div></section>
+<section class="block" id="services"><div class="wrap"><div class="tag">Services</div><h2>What we build</h2><div class="services"><article><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 4H30V27H2Z M2 11H30M6 7.5H8M12 16L8 19L12 22M20 16L24 19L20 22"/></svg><h3>Web applications</h3><p>Give customers a place to book appointments, submit requests and track progress from any device.</p><a href="#quote" data-pick="Website">Request a quote</a></article><article><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 10H28L30 29H2ZM10 13V8A6 6 0 0 1 22 8V13"/></svg><h3>E-commerce</h3><p>Make it easy to browse products, manage a cart and place orders while your team tracks stock.</p><a href="#quote" data-pick="Online store">Request a quote</a></article><article><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 3H14V14H3ZM18 3H29V14H18ZM3 18H14V29H3ZM18 18H29V29H18Z"/></svg><h3>Business systems</h3><p>Bring sales, invoicing and inventory into tools tailored to the people who manage them.</p><a href="#quote" data-pick="Custom software">Request a quote</a></article></div><details style="margin-top:20px"><summary>Explore more project types</summary><p><a style="color:#70e0ff" href="#quote" data-pick="Mobile app development">Mobile app development</a> · Plan a mobile experience for customers or field teams.</p><p><a style="color:#70e0ff" href="#quote" data-pick="AI & machine learning">AI & machine learning</a> · Explore a specific prediction or document processing task using your data.</p><p><a style="color:#70e0ff" href="#quote" data-pick="Chatbots & automation">Chatbots & automation</a> · Route customer enquiries and automate repeated steps in your workflow.</p><p><a style="color:#70e0ff" href="#quote" data-pick="UI/UX design">UI/UX design</a> · Prototype screens and test the path from first visit to checkout.</p><p><a style="color:#70e0ff" href="#quote" data-pick="Backend & API development">Backend & API development</a> · Connect your tools through APIs and shared business data.</p><p><a style="color:#70e0ff" href="#quote" data-pick="Cloud & DevOps">Cloud & DevOps</a> · Plan hosting, releases and monitoring for your web application.</p><p><a style="color:#70e0ff" href="#quote" data-pick="CRM & ERP systems">CRM & ERP systems</a> · Map customer relationships, stock, orders and finance in one system.</p></details></div></section>
 <div class="wrap"><section class="block" id="work"><div class="tag">Selected projects</div><h2>Try the software</h2><p>Explore six interactive demos with sample data. Each browser gets a separate workspace that expires 24 hours after your last edit.</p><div class="work"><article><div class="cover" aria-hidden="true" style="--shade:#145345;--light:#adf4cc"><div class="mini"><b>Rs 445,000 open</b><svg aria-hidden="true" viewBox="0 0 270 100"><path d="M0 95V85L41 64L70 75L110 38L142 48L186 19L216 32L270 5V95Z" fill="#adf4cc"/><path d="M0 85L41 64L70 75L110 38L142 48L186 19L216 32L270 5" fill="none" stroke="#145345" stroke-width="4"/></svg></div></div><div class="desc"><small>Sales pipeline</small><h3>Leadline</h3><p>Manage your sales pipeline and see how each deal changes projected revenue.</p><div class="between"><a class="cta" href="https://abubakar-business-demos.abubakar-sha-6676.chatgpt.site/pipeline">Try demo</a><a class="source" href="https://github.com/Abubakarshahid7/leadline-crm">Source code</a></div></div></article><article><div class="cover" aria-hidden="true" style="--shade:#813b24;--light:#ffbc8d"><div class="mini"><b>Dawn Coffee</b><svg aria-hidden="true" viewBox="0 0 270 100"><g transform="translate(0,4)"><rect width="83" height="90" rx="6" fill="#ffc495"/><path d="M22 12H61L66 79H17Z" fill="#fff8ea"/><circle cx="41" cy="40" r="14" fill="#ffc495"/><text x="41" y="67" font-size="11" text-anchor="middle">DAWN</text></g><g transform="translate(93,4)"><rect width="83" height="90" rx="6" fill="#e0d0fb"/><path d="M22 12H61L66 79H17Z" fill="#fff8ea"/><circle cx="41" cy="40" r="14" fill="#e0d0fb"/><text x="41" y="67" font-size="11" text-anchor="middle">DAWN</text></g><g transform="translate(186,4)"><rect width="83" height="90" rx="6" fill="#c1e4c8"/><path d="M22 12H61L66 79H17Z" fill="#fff8ea"/><circle cx="41" cy="40" r="14" fill="#c1e4c8"/><text x="41" y="67" font-size="11" text-anchor="middle">DAWN</text></g></svg></div></div><div class="desc"><small>Online store</small><h3>Dawn Coffee</h3><p>Build a coffee order and see delivery costs and stock levels update.</p><div class="between"><a class="cta" href="https://abubakar-business-demos.abubakar-sha-6676.chatgpt.site/shop">Try demo</a><a class="source" href="https://github.com/Abubakarshahid7/dawn-coffee-store">Source code</a></div></div></article><article><div class="cover" aria-hidden="true" style="--shade:#443478;--light:#beb8fc"><div class="mini"><b>Studio calendar</b><svg aria-hidden="true" viewBox="0 0 270 100"><g transform="translate(0,0)"><rect width="34" height="29" rx="5" fill="#edf0f2"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">1</text></g><g transform="translate(39,0)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">2</text></g><g transform="translate(78,0)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">3</text></g><g transform="translate(117,0)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">4</text></g><g transform="translate(156,0)"><rect width="34" height="29" rx="5" fill="#edf0f2"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">5</text></g><g transform="translate(195,0)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">6</text></g><g transform="translate(234,0)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">7</text></g><g transform="translate(0,33)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">8</text></g><g transform="translate(39,33)"><rect width="34" height="29" rx="5" fill="#edf0f2"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">9</text></g><g transform="translate(78,33)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">10</text></g><g transform="translate(117,33)"><rect width="34" height="29" rx="5" fill="#443478"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="white">11</text></g><g transform="translate(156,33)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">12</text></g><g transform="translate(195,33)"><rect width="34" height="29" rx="5" fill="#edf0f2"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">13</text></g><g transform="translate(234,33)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">14</text></g><g transform="translate(0,66)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">15</text></g><g transform="translate(39,66)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">16</text></g><g transform="translate(78,66)"><rect width="34" height="29" rx="5" fill="#edf0f2"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">17</text></g><g transform="translate(117,66)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">18</text></g><g transform="translate(156,66)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">19</text></g><g transform="translate(195,66)"><rect width="34" height="29" rx="5" fill="#beb8fc"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">20</text></g><g transform="translate(234,66)"><rect width="34" height="29" rx="5" fill="#edf0f2"/><text x="17" y="20" text-anchor="middle" font-size="14" fill="#443478">21</text></g></svg></div></div><div class="desc"><small>Scheduling</small><h3>Studio Hours</h3><p>Find an open time, book a photography session and manage reservations.</p><div class="between"><a class="cta" href="https://abubakar-business-demos.abubakar-sha-6676.chatgpt.site/booking">Try demo</a><a class="source" href="https://github.com/Abubakarshahid7/studio-hours-booking">Source code</a></div></div></article><article><div class="cover" aria-hidden="true" style="--shade:#425e22;--light:#d8ed95"><div class="mini"><b>Invoice #2</b><svg aria-hidden="true" viewBox="0 0 270 100"><g transform="translate(0,0)"><rect width="26" height="26" rx="3" fill="#d8ed95"/><rect x="37" y="4" width="100" height="6" rx="3" fill="#425e22"/><rect x="37" y="16" width="70" height="5" rx="2" fill="#bfc9c6"/><rect x="213" y="5" width="55" height="16" rx="8" fill="#e4e9e9"/></g><g transform="translate(0,33)"><rect width="26" height="26" rx="3" fill="#d8ed95"/><rect x="37" y="4" width="121" height="6" rx="3" fill="#425e22"/><rect x="37" y="16" width="70" height="5" rx="2" fill="#bfc9c6"/><rect x="213" y="5" width="55" height="16" rx="8" fill="#d8ed95"/></g><g transform="translate(0,66)"><rect width="26" height="26" rx="3" fill="#d8ed95"/><rect x="37" y="4" width="142" height="6" rx="3" fill="#425e22"/><rect x="37" y="16" width="70" height="5" rx="2" fill="#bfc9c6"/><rect x="213" y="5" width="55" height="16" rx="8" fill="#e4e9e9"/></g></svg></div></div><div class="desc"><small>Invoicing</small><h3>LedgerLeaf</h3><p>Create an itemized invoice, record partial payments and print a PDF.</p><div class="between"><a class="cta" href="https://abubakar-business-demos.abubakar-sha-6676.chatgpt.site/invoices">Try demo</a><a class="source" href="https://github.com/Abubakarshahid7/ledgerleaf-invoicing">Source code</a></div></div></article><article><div class="cover" aria-hidden="true" style="--shade:#254564;--light:#a3d9ef"><div class="mini"><b>Stock overview</b><svg aria-hidden="true" viewBox="0 0 270 100"><rect x="0" y="47" width="16" height="51" rx="3" fill="#254564"/><rect x="25" y="20" width="16" height="78" rx="3" fill="#254564"/><rect x="50" y="60" width="16" height="38" rx="3" fill="#e38159"/><rect x="75" y="13" width="16" height="85" rx="3" fill="#254564"/><rect x="100" y="54" width="16" height="44" rx="3" fill="#254564"/><rect x="125" y="6" width="16" height="92" rx="3" fill="#254564"/><rect x="150" y="28" width="16" height="70" rx="3" fill="#254564"/><rect x="175" y="40" width="16" height="58" rx="3" fill="#254564"/><rect x="200" y="18" width="16" height="80" rx="3" fill="#254564"/><rect x="225" y="62" width="16" height="36" rx="3" fill="#e38159"/><rect x="250" y="34" width="16" height="64" rx="3" fill="#254564"/></svg></div></div><div class="desc"><small>Inventory</small><h3>Stockroom</h3><p>Receive goods, dispatch orders and check which products need restocking.</p><div class="between"><a class="cta" href="https://abubakar-business-demos.abubakar-sha-6676.chatgpt.site/warehouse">Try demo</a><a class="source" href="https://github.com/Abubakarshahid7/stockroom-warehouse">Source code</a></div></div></article><article><div class="cover" aria-hidden="true" style="--shade:#69346a;--light:#ebb8e2"><div class="mini"><b>Support inbox</b><svg aria-hidden="true" viewBox="0 0 270 100"><g transform="translate(0,0)"><rect width="26" height="26" rx="13" fill="#ebb8e2"/><rect x="37" y="4" width="100" height="6" rx="3" fill="#69346a"/><rect x="37" y="16" width="70" height="5" rx="2" fill="#bfc9c6"/><rect x="213" y="5" width="55" height="16" rx="8" fill="#e4e9e9"/></g><g transform="translate(0,33)"><rect width="26" height="26" rx="13" fill="#ebb8e2"/><rect x="37" y="4" width="121" height="6" rx="3" fill="#69346a"/><rect x="37" y="16" width="70" height="5" rx="2" fill="#bfc9c6"/><rect x="213" y="5" width="55" height="16" rx="8" fill="#ebb8e2"/></g><g transform="translate(0,66)"><rect width="26" height="26" rx="13" fill="#ebb8e2"/><rect x="37" y="4" width="142" height="6" rx="3" fill="#69346a"/><rect x="37" y="16" width="70" height="5" rx="2" fill="#bfc9c6"/><rect x="213" y="5" width="55" height="16" rx="8" fill="#e4e9e9"/></g></svg></div></div><div class="desc"><small>Customer support</small><h3>ReplyDesk</h3><p>Assign urgent tickets, write replies and resolve customer requests.</p><div class="between"><a class="cta" href="https://abubakar-business-demos.abubakar-sha-6676.chatgpt.site/support">Try demo</a><a class="source" href="https://github.com/Abubakarshahid7/replydesk-support">Source code</a></div></div></article></div></section>
-<section class="block" id="about"><div><div class="tag">About us</div><h2>Work directly with<br>Abubakar Shahid.</h2></div><div><p>I run an independent software studio focused on the everyday work behind a business. Tell me how you handle a sale, a booking or a support request today, and where things slow down.</p><p>We’ll map out the steps together, agree on the scope and review a working version before launch. You’ll have a direct line to me throughout the project.</p></div></section></div></main>
+<section class="block" id="about"><div><div class="tag">About us</div><h2>Work directly with<br>Abubakar Shahid.</h2><canvas aria-hidden="true" id="world" width="620" height="310" style="width:min(100%,390px);display:block;background:radial-gradient(circle,#134db966,transparent 55%)"></canvas></div><div><p>I run an independent software studio focused on the everyday work behind a business. Tell me how you handle a sale, a booking or a support request today, and where things slow down.</p><p>We’ll map out the steps together, agree on the scope and review a working version before launch. You’ll have a direct line to me throughout the project.</p></div></section></div><div class="wrap"><section class="block" id="process"><div class="tag">Our process</div><h2>From first call to launch</h2>
+<ol><li><h3>Discovery</h3><p>We map your current workflow and agree on the features, budget and timeline.</p></li><li><h3>Design</h3><p>Review a prototype with your team and flag what needs to change.</p></li><li><h3>Development</h3><p>We build the application and test the steps your customers use most.</p></li><li><h3>Launch & support</h3><p>We deploy your software, walk you through it and plan ongoing maintenance.</p></li></ol>
+<div class="stack" aria-label="Technologies used in our demos"><span>JavaScript</span><span>Three.js</span><span>Node.js</span><span>SQLite</span><span>Cloudflare Workers</span><span>D1</span></div></section>
+<section class="block" id="faq"><div class="tag">FAQ</div><h2>Before we start</h2>
+<details><summary>What does a custom project cost?</summary><p>Pricing depends on the workflows, integrations and support you need. Share your priorities in the quote form for an estimate tailored to your project.</p></details>
+<details><summary>Can I test the applications first?</summary><p>Yes. Open any of the six demos above without signing in. Use fictional details. Each demo resets after 24 hours without edits and does not process real orders or payments.</p></details>
+<details><summary>What happens after I request a quote?</summary><p>WhatsApp opens with your project summary. Press Send to share it with Abubakar. We’ll clarify the scope and agree on next steps before work begins.</p></details></section></div></main>
 <div class="wrap"><section id="quote"><aside><h2>Get a quote</h2><p>Tell me what you want to build. I’ll review your brief and discuss scope, timing and pricing with you on WhatsApp.</p><a class="cta" href="https://wa.me/923141624463" target="_blank" rel="noopener noreferrer"><svg style="width:21px;height:21px;margin:0" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 17a10 10 0 1 1 4 4l-6 1Z"/><path fill="currentColor" d="M8 6q-3 1-1 5t7 6q3 1 4-3l-4-2-1.5 1.5q-2-1-3-3L11 9 9 6Z"/></svg>WhatsApp</a><p>+92 314 1624463</p></aside>
 <form id="brief" action="https://wa.me/923141624463" method="get" target="_blank" rel="noopener noreferrer">
-<label>Your name<input id="client" autocomplete="name" maxlength="70" required pattern=".*\S.*" placeholder="Full name"></label>
-<label>Project type<select id="service" required><option value="">Choose a service</option><option>Custom software</option><option>Website</option><option>Sales CRM</option><option>Online store</option><option>Booking system</option><option>Invoicing</option><option>Inventory management</option><option>Customer support</option><option>Other</option></select></label>
+<fieldset class="wide" id="plan"><small>Step 1 of 2 · Project scope</small><label>What do you need?<select id="scope"><option>New application</option><option>Upgrade an existing system</option><option>Prototype</option><option>Not sure yet</option></select></label><label>Features and integrations<input id="features" maxlength="200" placeholder="e.g. Customer login, reports, order tracking"></label><label>Project size<select id="complexity"><option>Help me decide</option><option>Single workflow</option><option>Multiple workflows</option><option>Multi-team system</option></select></label><button type="button" id="next">Next · Contact details</button></fieldset><fieldset class="wide" id="contactFields" hidden disabled><small>Step 2 of 2 · Your details</small><label>Your name<input id="client" autocomplete="name" maxlength="70" required pattern=".*\S.*" placeholder="Full name"></label>
+<label>Project type<select id="service" required><option value="">Choose a service</option><option>Custom software</option><option>Website</option><option>Sales CRM</option><option>Online store</option><option>Booking system</option><option>Invoicing</option><option>Inventory management</option><option>Customer support</option><option>Mobile app development</option><option>AI & machine learning</option><option>Chatbots & automation</option><option>UI/UX design</option><option>Backend & API development</option><option>Cloud & DevOps</option><option>CRM & ERP systems</option><option>Other</option></select></label>
 <label>Budget (optional)<input id="budget" maxlength="60" placeholder="Amount and currency"></label>
 <label>Timeline (optional)<input id="timeline" maxlength="60" placeholder="e.g. 4 weeks"></label>
 <label class="wide">Project details<textarea id="details" rows="4" required maxlength="800" placeholder="What should the software do, and who will use it?"></textarea></label>
-<small class="wide">This opens a WhatsApp draft. Review it and press Send to request your quote. Please leave out confidential details.</small>
+<button id="back" type="button">Edit project scope</button><small class="wide">This opens a WhatsApp draft. Review it and press Send to request your quote. Please leave out confidential details.</small>
 <input type="hidden" name="text" id="draft"><button class="wide">Continue to WhatsApp</button>
-</form></section>
+</fieldset></form></section>
 <footer class="foot"><span>© Abubakar Shahid</span><a href="https://github.com/Abubakarshahid7">GitHub profile</a><a href="#top">Back to top</a></footer></div>
 <script>
 const field=id=>document.getElementById(id)
+const steps=next=>{
+ field('plan').hidden=next
+ field('contactFields').disabled=field('contactFields').hidden=!next
+ field(next?'client':'scope').focus({preventScroll:true})
+ field('quote').scrollIntoView()
+}
+field('next').onclick=()=>steps(true)
+field('back').onclick=()=>steps(false)
+document.querySelectorAll('[data-pick]').forEach(a=>a.onclick=()=>field('service').value=a.dataset.pick)
 field('details').oninput=()=>field('details').setCustomValidity('')
 field('brief').onsubmit=event=>{
+ if(field("contactFields").disabled){event.preventDefault();steps(true);return}
  const value=id=>field(id).value.trim()
  if(!value('details')){
    event.preventDefault()
@@ -101,7 +184,7 @@ field('brief').onsubmit=event=>{
    field('details').reportValidity()
    return
  }
- field('draft').value=['Hi Abubakar, I would like a quote.','Name: '+value('client'),'Project: '+value('service'),value('budget')&&'Budget: '+value('budget'),value('timeline')&&'Timeline: '+value('timeline'),'Details: '+value('details')].filter(Boolean).join('\n')
+ field('draft').value=['Hi Abubakar, I would like a quote.','Name: '+value('client'),'Project: '+value('service'),'Scope: '+value('scope'),'Size: '+value('complexity'),value('features')&&'Features: '+value('features'),value('budget')&&'Budget: '+value('budget'),value('timeline')&&'Timeline: '+value('timeline'),'Details: '+value('details')].filter(Boolean).join('\n')
 }
 </script><script>const legacy=location.hash.slice(1);if(["pipeline","shop","booking","invoices","warehouse","support"].includes(legacy))location.replace('https://abubakar-business-demos.abubakar-sha-6676.chatgpt.site/'+legacy)</script><script>const menu=document.querySelector('#menu'),nav=document.querySelector('nav')
 function toggle(open){
@@ -115,58 +198,184 @@ const observe=new IntersectionObserver(entries=>entries.forEach(e=>{
   if(e.isIntersecting){e.target.classList.add('seen');observe.unobserve(e.target)}
 }),{threshold:.08})
 document.querySelectorAll('article,#about,#quote').forEach(el=>observe.observe(el))
-const canvas=document.querySelector('#art'),ctx=canvas.getContext('2d')
-const motion=matchMedia('(prefers-reduced-motion: reduce)')
-const {sin,cos,PI,hypot}=Math
-function drawKnot(time){
-  const N=240,M=64,points=[],rings=[]
-  const angle=.28+.15*sin(time),tilt=.36+.18*cos(time*.83)
-  for(let i=0;i<N;i++){
-    const t=i*2*PI/N
-    const x=sin(t)+2*sin(2*t),y=cos(t)-2*cos(2*t),z=-1.3*sin(3*t)
-    const h=y*cos(tilt)-z*sin(tilt)
-    points.push([x*cos(angle)-h*sin(angle),x*sin(angle)+h*cos(angle),z*cos(tilt)+y*sin(tilt)])
-  }
-  for(let i=0;i<N;i++){
-    const p=points[i],a=points[(i+1)%N],b=points[(i+N-1)%N]
-    let [x,y,z]=a.map((v,k)=>v-b[k])
-    const l=hypot(x,y,z),r=hypot(x,y)
-    const u=[y/r,-x/r,0],v=[x*z/r/l,y*z/r/l,-r/l]
-    const ring=[]
-    for(let j=0;j<M;j++){
-      const t=j*2*PI/M
-      const n=u.map((q,k)=>q*cos(t)+v[k]*sin(t))
-      ring.push([(p[0]+.72*n[0])*124+500,(p[1]+.72*n[1])*124+540,n[0],n[1],n[2]])
-    }
-    rings.push(ring)
-  }
-  ctx.clearRect(0,0,1000,1000)
-  const order=points.map((_,i)=>i).sort((a,b)=>points[a][2]-points[b][2])
-  for(const i of order){
-    const A=rings[i],B=rings[(i+1)%N]
-    for(let j=0;j<M;j++){
-      const a=A[j],b=A[(j+1)%M],c=B[(j+1)%M],d=B[j]
-      const [,,x,y,z]=a
-      if(z<-.085)continue
-      const light=Math.max(0,-.48*x-.68*y+.54*z)
-      const shine=light**16,edge=(1-Math.abs(z))**3
-      const glint=Math.max(0,.68*x+.6*y+.42*z)**10
-      const intensity=.66+.16*points[i][2]+.17*sin(i*.052+time)
-      const g=Math.min(255,(75+168*light+185*edge+95*glint)*intensity+98*shine)
-      const color='rgb('+Math.floor(g*.14+140*shine+65*edge)+','+Math.floor(g)+','+Math.floor(g*(.82+.16*sin(i*.026))+60*glint)+')'
-      ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.lineTo(d[0],d[1]);ctx.closePath()
-      ctx.fillStyle=color;ctx.fill();ctx.lineWidth=1;ctx.strokeStyle=color;ctx.stroke()
-      ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1])
-      ctx.lineWidth=2.8;ctx.strokeStyle='rgba(0,12,20,.62)';ctx.stroke()
-    }
-  }
-}
-drawKnot(0)
-let last=0
-function tick(ms){
- if(!motion.matches&&!document.hidden&&canvas.getBoundingClientRect().bottom>0&&ms-last>90){
-   drawKnot(ms*.00042);last=ms
+const tiltCards=document.querySelectorAll('.work article,.services article')
+tiltCards.forEach(card=>{
+ card.onpointermove=e=>{
+  if(reduced.matches||freeze||e.pointerType==='touch')return
+  const r=card.getBoundingClientRect()
+  card.style.transform='perspective(850px) rotateY('+((e.clientX-r.left)/r.width-.5)*11+'deg) rotateX('+(.5-(e.clientY-r.top)/r.height)*9+'deg)'
  }
- requestAnimationFrame(tick)
+ card.onpointerleave=()=>card.style.transform=''
+})
+const world=document.getElementById('world'),pen=world.getContext('2d')
+function globe(ms){
+ if(world.getBoundingClientRect().bottom<0||world.getBoundingClientRect().top>innerHeight){requestAnimationFrame(globe);return}
+ const a=freeze?0:ms*.00017
+ pen.clearRect(0,0,620,310)
+ const point=(lat,lon)=>[310+134*Math.cos(lat)*Math.sin(lon+a),155-134*Math.sin(lat),Math.cos(lat)*Math.cos(lon+a)]
+ for(let i=-19;i<=19;i++){
+  const lat=i*Math.PI/40,count=Math.round(88*Math.cos(lat))
+  for(let j=0;j<count;j++){
+   const lon=2*Math.PI*j/count,[x,y,z]=point(lat,lon)
+   pen.fillStyle='rgba(82,174,255,'+(.46+.39*z)+')'
+   pen.fillRect(x,y,2.6,2.6)
+  }
+ }
+ const hubs=[[.65,-1.1],[.35,.54],[-.56,1.3],[.8,2.51],[-.26,-2.4],[.18,-.24]].map(([lat,lon])=>point(lat,lon))
+ for(const [i,[x,y,z]] of hubs.entries()){
+  const [u,v]=hubs[(i+1)%hubs.length]
+  pen.strokeStyle='rgba(131,114,255,'+(.48+.35*z)+')'
+  pen.beginPath();pen.moveTo(x,y);pen.quadraticCurveTo((x+u)/2,(y+v)/2-80,u,v);pen.stroke()
+  pen.fillStyle='#81efff';pen.beginPath();pen.arc(x,y,4+z*2,0,Math.PI*2);pen.fill()
+ }
+ requestAnimationFrame(globe)
 }
-requestAnimationFrame(tick)</script></body></html>
+requestAnimationFrame(globe)
+const stage=document.querySelector('#stage'),canvas=document.querySelector('#robot')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+let px=0,py=0,wave=-10,drag=0,startX,from,freeze=reduced.matches
+const now=()=>performance.now()/1000
+const pause=document.querySelector('#pause')
+function updatePause(){pause.textContent=freeze?'Play motion':'Pause motion';document.body.classList.toggle('still',freeze)}
+pause.onclick=()=>{freeze=!freeze;updatePause()}
+updatePause()
+const greet=()=>{wave=now();drag=0;stage.classList.remove('wave');void stage.offsetWidth;stage.classList.add('wave')}
+document.querySelector('#hello').onclick=greet
+stage.onpointerdown=e=>{startX=e.clientX;from=drag;stage.setPointerCapture(e.pointerId)}
+stage.onpointerup=e=>{if(Math.abs(e.clientX-startX)<6)greet();startX=undefined}
+stage.onpointercancel=()=>startX=undefined
+window.addEventListener('pointermove',e=>{
+ if(startX!==undefined)drag=from+(e.clientX-startX)*.012
+ stage.style.setProperty("--turn",drag*30+"deg");const box=stage.getBoundingClientRect()
+ px=Math.max(-1,Math.min(1,(e.clientX-box.left-box.width*.5)/(box.width*.63)))
+ py=Math.max(-1,Math.min(1,(e.clientY-box.top-box.height*.35)/(box.height*.6)))
+})
+async function launch(){
+ const T=await import('https://abubakar-business-demos.abubakar-sha-6676.chatgpt.site/three-r160.mjs')
+ const renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'low-power'})
+ const scene=new T.Scene(),camera=new T.PerspectiveCamera(34,1,.1,60)
+ camera.position.set(0,.05,9.7)
+ function size(){
+   const w=stage.clientWidth,h=stage.clientHeight
+   renderer.setPixelRatio(Math.min(1.6,devicePixelRatio))
+   renderer.setSize(w,h,false);camera.aspect=w/h;camera.position.z=9.7/Math.min(1,camera.aspect);camera.updateProjectionMatrix()
+ }
+ new ResizeObserver(size).observe(stage);size()
+ const group=(parent,x=0,y=0,z=0)=>{
+   const g=new T.Group();parent.add(g);g.position.set(x,y,z);return g
+ }
+ const mat=(color,metalness=.35,roughness=.24)=>new T.MeshStandardMaterial({color,metalness,roughness})
+ const glow=color=>new T.MeshBasicMaterial({color})
+ const pearl=mat(0xe2edff,.42,.24),trim=mat(0x475376,.65,.26),dark=mat(0x111932,.45,.26),glass=mat(0x030818,.38,.16),azure=glow(0x36dfff),white=glow(0xdbffff),indigo=mat(0x4338ae)
+ const unit=new T.SphereGeometry(1,48,32)
+ function mesh(parent,geo,m,x,y,z){
+   const o=new T.Mesh(geo,m);o.position.set(x,y,z);parent.add(o);return o
+ }
+ function oval(parent,m,x,y,z,a,b,c){
+   const o=mesh(parent,unit,m,x,y,z);o.scale.set(a,b,c);return o
+ }
+ function shell(parent,m,x,y,z,a,b,c,k=.68){
+   const geo=new T.SphereGeometry(1,80,52),pos=geo.attributes.position
+   const f=n=>Math.sign(n)*Math.abs(n)**k
+   for(let i=0;i<pos.count;i++)pos.setXYZ(i,f(pos.getX(i))*a,f(pos.getY(i))*b,f(pos.getZ(i))*c)
+   geo.computeVertexNormals()
+   return mesh(parent,geo,m,x,y,z)
+ }
+ function ring(parent,m,x,y,z,r,t,axis='z'){
+   const o=mesh(parent,new T.TorusGeometry(r,t,10,72),m,x,y,z)
+   if(axis==='x')o.rotation.y=Math.PI/2
+   if(axis==='y')o.rotation.x=Math.PI/2
+   return o
+ }
+ const root=group(scene,0,-.04),head=group(root,0,.88),body=group(root,0,-.93)
+ shell(head,pearl,0,0,0,1.48,1.09,1.04,.75)
+ shell(head,trim,0,-.035,.54,1.376,.915,.69,.72)
+ shell(head,dark,0,-.035,.575,1.35,.89,.7,.72)
+ shell(head,glass,0,-.035,.633,1.32,.858,.69,.72)
+ const eyes=[]
+ for(const side of [-1,1]){
+   const ear=group(head,side*1.42,-.04,0)
+   oval(ear,dark,0,0,0,.27,.59,.56)
+   oval(ear,pearl,side*.118,0,0,.23,.52,.49)
+   ring(ear,azure,side*.273,0,0,.335,.033,'x')
+   oval(ear,trim,side*.308,0,0,.055,.265,.265)
+   ring(ear,indigo,side*.362,0,0,.16,.018,'x')
+   const eye=group(head,side*.504,.045,1.316);eyes.push(eye)
+   eye.rotation.y=side*.12
+   shell(eye,azure,0,0,0,.137,.30,.047,.82)
+   shell(eye,white,0,0,.035,.087,.255,.024,.86)
+   for(let i=0;i<3;i++)oval(head,azure,side*(.71+i*.088),-.326,1.244-i*.018,.018,.039,.024)
+   const light=new T.PointLight(0x12cfff,1.2,1.05)
+   light.position.set(side*.5,.04,1.58);head.add(light)
+ }
+ const smile=new T.CatmullRomCurve3([[-.20,-.302,1.319],[0,-.369,1.32],[.20,-.302,1.319]].map(v=>new T.Vector3(...v)))
+ mesh(head,new T.TubeGeometry(smile,24,.021,8,false),azure,0,0,0)
+ oval(body,dark,0,.65,0,.53,.4,.5)
+ ring(body,azure,0,.593,0,.49,.041,'y')
+ oval(body,trim,0,-.12,0,.89,.97,.66)
+ const suit=shell(body,pearl,0,.012,0,.94,.94,.71,.88)
+ const p=suit.geometry.attributes.position
+ for(let i=0;i<p.count;i++)p.setX(i,p.getX(i)*(1+p.getY(i)*.23))
+ suit.geometry.computeVertexNormals()
+ oval(body,dark,0,.08,.69,.345,.345,.083)
+ ring(body,trim,0,.08,.759,.293,.038)
+ ring(body,azure,0,.08,.785,.23,.029)
+ oval(body,azure,0,.08,.785,.114,.114,.025)
+ for(let i=-1;i<=1;i++)oval(body,trim,i*.09,-.48,.642,.022,.054,.016)
+ const arms=[]
+ for(const side of [-1,1]){
+   const arm=group(body,side*.95,.35);arms.push(arm)
+   oval(arm,dark,0,0,0,.28,.28,.28)
+   shell(arm,pearl,0,-.37,0,.33,.53,.354,.85)
+   oval(arm,trim,0,-.87,0,.235,.22,.228)
+   ring(arm,azure,0,-.916,0,.214,.028,'y')
+   const hand=group(arm,0,-1.14,.012)
+   shell(hand,pearl,0,0,0,.27,.254,.21,.78)
+   for(let j=-1;j<=1;j++){
+     const finger=shell(hand,pearl,j*.163,-.267,.024,.076,.177-.032*Math.abs(j),.1,.8)
+     finger.rotation.z=.14*j
+   }
+   oval(hand,pearl,-side*.226,-.036,.128,.104,.19,.1).rotation.z=-side*.55
+ }
+ for(const side of [-1,1]){
+   const leg=group(body,side*.415,-.84)
+   leg.rotation.z=side*.18
+   oval(leg,dark,0,.052,0,.27,.27,.27)
+   shell(leg,pearl,0,-.209,.065,.363,.385,.41,.77)
+   oval(leg,trim,0,-.50,.04,.302,.092,.323)
+ }
+ scene.add(new T.HemisphereLight(0xeaf6ff,0x676fff,1.72))
+ for(const [color,x,y,z,power] of [[0xffffff,-4,7,4,3.1],[0x04ceff,-4,1,-3,5],[0x9246ff,4,2,-2,6],[0x5f86ff,2,-3,3,1.25]]){
+   const l=new T.DirectionalLight(color,power);l.position.set(x,y,z);scene.add(l)
+ }
+ const dust=new T.BufferGeometry(),dots=[]
+ for(let i=0;i<240;i++)dots.push(Math.sin(i*38.3)*3.6,Math.cos(i*71.6)*3.5,-Math.random()*4)
+ dust.setAttribute('position',new T.Float32BufferAttribute(dots,3))
+ const stars=new T.Points(dust,new T.PointsMaterial({size:.018,color:0x9cbcff,transparent:true,opacity:.72}))
+ scene.add(stars)
+ let last=-1,t=0
+ function frame(){
+   const sec=now()
+   if(sec-last<.032||document.hidden||stage.getBoundingClientRect().bottom<0){requestAnimationFrame(frame);return}
+   if(!freeze)t+=Math.min(.05,sec-last)
+   last=sec
+   const age=sec-wave,w=age<1.85?Math.min(1,age*4,(1.85-age)*4):0
+   root.position.y=-.04+.083*Math.sin(t*1.9)
+   root.rotation.y+=((drag-.27+.075*Math.sin(t)) - root.rotation.y)*.14
+   camera.position.y=freeze?.05:.05+Math.min(1,window.scrollY/700)*.6;camera.lookAt(0,0,0);root.rotation.z=.05*Math.cos(t*1.3)
+   head.rotation.y+=((freeze?0:px*.44)-head.rotation.y)*.105
+   head.rotation.x+=((freeze?0:py*.27)-head.rotation.x)*.11
+   head.rotation.z=.048*Math.sin(t*1.6)+.14*w
+   for(const eye of eyes)eye.scale.y=1-.94*Math.pow(Math.max(0,Math.cos(t*1.6+1)),115)
+   arms[0].rotation.z=-.48-.10*Math.sin(t*1.6)
+   arms[1].rotation.z=.48+.10*Math.sin(t*1.6)+w*(1.75+.32*Math.sin(age*16))
+   arms[1].rotation.x=-.25
+   stars.rotation.z=t*.023
+   renderer.render(scene,camera)
+   stage.classList.add('rendered')
+   requestAnimationFrame(frame)
+ }
+ canvas.addEventListener('webglcontextlost',()=>stage.classList.remove('rendered'))
+ frame()
+}
+launch().catch(()=>stage.classList.add('fallback'))</script></body></html>
